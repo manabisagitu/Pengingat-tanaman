@@ -1,0 +1,21 @@
+{
+  "name": "pengingat-tanaman",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --format=iife --outfile=www/app.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/local-notifications": "^9.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "esbuild": "^0.28.2"
+  }
+}

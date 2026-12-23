@@ -1,0 +1,8 @@
+{
+  "appId": "com.manabisagitu.pengingattanaman",
+  "appName": "Pengingat Tanaman",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_leaf", "iconColor": "#2BB673" }
+  }
+}
