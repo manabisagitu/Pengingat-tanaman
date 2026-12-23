@@ -1,5 +1,5 @@
 // Pasang ikon daun dan warna tema ke proyek Android hasil "cap add android".
-import { writeFileSync, readdirSync, rmSync, existsSync } from 'node:fs';
+import { writeFileSync, readdirSync, rmSync, existsSync, readFileSync } from 'node:fs';
 
 const res = 'android/app/src/main/res';
 const leaf = (size, color, scale, shift) => `<vector xmlns:android="http://schemas.android.com/apk/res/android"
@@ -25,4 +25,10 @@ for (const dir of readdirSync(res).filter(d => d.startsWith('drawable'))) {
   if (existsSync(`${res}/${dir}/splash.png`)) rmSync(`${res}/${dir}/splash.png`);
 }
 writeFileSync(`${res}/drawable/splash.xml`, `<shape xmlns:android="http://schemas.android.com/apk/res/android"><solid android:color="#06231A"/></shape>\n`);
+// Nomor versi naik tiap build.
+const run = Number(process.env.GITHUB_RUN_NUMBER || 1);
+const gradle = 'android/app/build.gradle';
+writeFileSync(gradle, readFileSync(gradle, 'utf8')
+  .replace(/versionCode \d+/, `versionCode ${run}`)
+  .replace(/versionName "[^"]*"/, `versionName "1.0.${run}"`));
 console.log('Ikon dan tema terpasang.');

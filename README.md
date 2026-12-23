@@ -4,9 +4,9 @@ Aplikasi Android: pilih tanaman, foto, lalu dapatkan pengingat siram, semprot, p
 
 ## Unduh APK
 
-1. Buka tab **Actions** → **Build APK** → pilih run terbaru yang centang hijau.
-2. Unduh artifact **pengingat-tanaman-apk** (perlu login GitHub), ekstrak zip-nya.
-3. Buka `app-debug.apk` di HP dan izinkan "instal dari sumber tidak dikenal". Minimal Android 8.
+1. Buka halaman **Releases** repo ini dan pilih versi terbaru.
+2. Unduh `pengingat-tanaman-debug.apk`.
+3. Buka di HP dan izinkan "instal dari sumber tidak dikenal". Minimal Android 8.
 
 ## Pembaruan tanpa kehilangan data
 
